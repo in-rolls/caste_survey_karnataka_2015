@@ -21,6 +21,7 @@ def package():
         [
             *data,
             manifest,
+            out / "schema.json",
             *Path("inventory").glob("*.csv"),
             *Path("scripts").glob("*.py"),
             Path("README.md"),
